@@ -1,0 +1,51 @@
+UML
+
+Modificadores de acceso a miembros
+Todas las clases poseen diferentes niveles de acceso en función del modificador de acceso (visibilidad). A continuación te mostramos los niveles de acceso con sus símbolos correspondientes:
+
+Público (+)
+Privado (-)
+Protegido (#)
+Paquete (~)
+Derivado (/)
+Estático (subrayado)
+
+
+Clases: Una plantilla para crear objetos e implementar un comportamiento en un sistema. En UML, una clase representa un objeto o un conjunto de objetos que comparte una estructura y un comportamiento comunes. Se representan con un rectángulo que incluye filas del nombre de la clase, sus atributos y sus operaciones. Al dibujar una clase en un diagrama de clases, solo se debe cumplimentar la fila superior. Las otras son opcionales y se usan si deseas agregar más detalles.
+
+Nombre: La primera fila en una figura de clase.
+
+Atributos: La segunda fila en una figura de clase. Cada atributo de una clase está ubicado en una línea separada.
+
+Métodos: La tercera fila en una figura de clase. También conocidos como "operaciones", los métodos se organizan en un formato de lista donde cada operación posee su propia línea.
+
+Señales: Símbolos que representan comunicaciones unidireccionales y asincrónicas entre objetos activos.
+
+Tipos de datosClasificadores que definen valores de datos. Los tipos de datos pueden modelar tanto enumeraciones como tipos primitivos.
+
+Paquetes: Figuras diseñadas para organizar clasificadores relacionados en un diagrama. Se simbolizan con una figura de un gran rectángulo con pestañas.
+
+Interfaces: Una recopilación de firmas de operaciones o de definiciones de atributo que define un conjunto uniforme de comportamientos. Las interfaces son similares a una clase, excepto por que una clase puede tener una instancia de su tipo, y una interfaz debe poseer, como mínimo, una clase para implementarla.
+
+Enumeraciones: Representaciones de tipos de datos definidos por el usuario. Una enumeración incluye grupos de identificadores que representan valores de la enumeración.
+
+Objetos: Instancias de una clase o clases. Los objetos se pueden agregar a un diagrama de clases para representar instancias prototípicas o concretas.
+
+
+--Asociación unidireccional: Una relación un poco menos común entre dos clases. Una clase está consciente de la otra e interactúa con ella. La asociación unidireccional se dibuja con una línea de conexión recta que señala una punta de flecha abierta desde la clase "knowing" a la clase "known".
+
+asociación unidireccional en diagrama de clases
+
+
+//tipos de asociación 
+https://manuel.cillero.es/wp-content/uploads/2013/11/tipos-asociacion.png?x26599
+
+
+
+
+
+
+
+
+
+Artefactos: Elementos modelo que representan las entidades concretas de un sistema de software, como documentos, bases de datos, archivos ejecutables, componentes de software y más.
